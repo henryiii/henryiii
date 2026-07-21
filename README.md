@@ -6,7 +6,9 @@
 
 [Modern&nbsp;CMake](https://cliutils.gitlab.io/modern-cmake/) &bullet;
 [CompClass](https://henryiii.github.io/compclass) &bullet;
-[se-for-sci](https://henryiii.github.io/se-for-sci)
+[se-for-sci](https://henryiii.github.io/se-for-sci) &bullet;
+[SIMPLE-Py](https://scikit-build.org/SIMPLE-Py)
+
 
 #### My workshops
 
@@ -60,5 +62,6 @@ Python [CPU](https://github.com/henryiii/python-performance-minicourse), [GPU](h
 [ISciNumPy](https://iscinumpy.dev) &bullet;
 [Scientific-Python Development Guide](https://learn.scientific-python.org/development) &bullet;
 [IRIS-HEP](https://iris-hep.org) &bullet;
-[Scikit-HEP](https://scikit-hep.org) &bullet;
+[Scikit-HEP](https://scikit-hep.org) &bullet; &bullet;
+[scikit-build](https://scikit-build.org) &bullet;
 [CLARIPHY](https://clariphy.org)
